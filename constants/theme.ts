@@ -5,25 +5,29 @@
 
 import { Platform } from 'react-native';
 
-const tintColorLight = '#0a7ea4';
-const tintColorDark = '#fff';
+const tintColorLight = '#8C7150'; // Premium Muted Gold/Bronze
+const tintColorDark = '#D4AF37';  // Luxury Shiny Gold
 
 export const Colors = {
   light: {
-    text: '#11181C',
-    background: '#fff',
+    text: '#1A1A1A',
+    background: '#FCFAF7',
     tint: tintColorLight,
-    icon: '#687076',
-    tabIconDefault: '#687076',
+    icon: '#7E7A75',
+    tabIconDefault: '#7E7A75',
     tabIconSelected: tintColorLight,
+    card: '#FFFFFF',
+    border: '#E8E4DF',
   },
   dark: {
-    text: '#ECEDEE',
-    background: '#151718',
+    text: '#F9F6F0',
+    background: '#121212',
     tint: tintColorDark,
     icon: '#9BA1A6',
     tabIconDefault: '#9BA1A6',
     tabIconSelected: tintColorDark,
+    card: '#1E1E1E',
+    border: '#2C2C2C',
   },
 };
 
